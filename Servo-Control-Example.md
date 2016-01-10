@@ -1,1 +1,1 @@
-Blah
+![Control Diagram](https://github.com/amlalejini/misc_arduino_ros_examples/blob/master/wiki/images/servo_control.png?raw=true)
